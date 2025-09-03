@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="php" method="post" enctype="multipart/form-data">
+        <label for="Username">Username</label>
+        <input type="text" id="Username" placeholder="Alicia001" required>
+        <br>
+        <label for="password">password</label>
+        <input type="text" id="password" placeholder="flimzy1253" minlength="6" maxlength="15" required>
+        <br>
+        <label>Email</label>
+        <input type="Email" id="Email" placeholder="fakegame09@gmail.com">
+        <br>
+        <label for="Phone">Phone Num.</label>
+        <input type="tel" id="Phone" placeholder="070-1234-5678" pattern="[0-9]{4}-[0-9]{3}">
+        <br>
+        <label for="Birthday">Birthday</label>
+        <input type="date" id="Birthday">
+        <br>
+        <label for="Quantity">Quantity</label>
+        <input type="number" id="Quantity" min="0" max="100" value="1">
+        <br>
+        <div>
+            <label for="Mr">Mr</label>
+            <input type="radio" id="Mr" name="title">
+             <label for="Mrs">Mrs</label>
+            <input type="radio" id="Mrs" name="title">
+             <label for="Phd">Phd</label>
+            <input type="radio" id="Phd" name="title">
+        </div>
+        <br>
+        <label for="Payment">Payment</label>
+        <select id="Payment">
+            <option value="Visa">Visa</option>
+             <option value="Mastercard">Mastercard</option>
+              <option value="Giftcard">Giftcard</option>
+               <option value="Opay">Opay</option>
+        </select>
+        <br>
+        <Label for="Suscribe">Suscribe</Label>
+        <input type="checkbox" id="Suscribe">
+        <br>
+       <label for="Comment">Comment</label>
+       <textarea type="Comment" id="Comment" rows="4" cols="25"></textarea>
+       <br>
+       <label for="file">file</label>
+       <input type="file" id="file" accept="image/png,image/jpeg"> 
+       <br>
+        <input type="submit">
+    </form>
+
+</body>
+</html>

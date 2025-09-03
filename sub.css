@@ -1,0 +1,56 @@
+
+body{
+            background-color: aqua;
+        }
+ h1{
+            background-color: black;
+            color: blueviolet;
+        }
+#h1{
+     background-color: grey;
+            color: tomato;
+}
+.odd{
+    background-color: brown;
+}
+.even{
+    background-color: gold;
+}
+/*font*/
+#pop{
+    font-family: consolas,sans-serif ;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 17px;
+    text-decoration: dashed underline red;
+}/*border*/
+h2{
+    border-style: outset;
+    border-width: 5px;
+    border-radius: 5px;
+    border-color:royalblue;
+    padding:5px;
+    text-decoration: dotted underline rosybrown,;
+}
+h3{
+    border-top: solid;
+    border-bottom: solid;
+    border-right: solid;
+    border-top-width: 5px;
+    border-top-color: yellowgreen;
+    border-top-right-radius: 5px;
+    border: solid;
+}
+/*
+#body{
+    background: linear-gradient(skyblue,orange);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}*/
+#body{
+    background-image: url(jr-korpa-6uEtb1fLX7E-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}

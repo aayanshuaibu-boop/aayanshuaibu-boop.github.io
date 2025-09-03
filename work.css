@@ -1,0 +1,93 @@
+#wk{
+     border: 5px, solid;
+    height: 250px;
+    width: 250px;
+    font-size: 225px;
+    background-color:plum;
+    text-align: center;
+
+    transform: translate(40px,40px);
+    transform: rotateX(180deg);
+    transform: rotateY(180deg);
+    transform: scale(2,2);
+    transform: scaleX(2);
+    transform: scaleY(2);
+    transform: skewX(45deg);
+    transform: skewY(45deg);
+}
+
+#anime{
+     border: 5px, solid;
+    height: 250px;
+    width: 450px;
+    font-size: 200px;
+    background-color:mediumblue;
+    text-align: center;
+
+    animation:5s linear 1s infinite running Slides;
+}
+@keyframes Slides{
+    from{margin-left: 100%;}
+    to{margin-left: 0%;}
+}
+
+#ani{
+     border: 5px, solid;
+    height: 250px;
+    width: 450px;
+    font-size: 200px;
+    background-color:tomato;
+    text-align: center;
+
+    animation: 5s linear 1s infinite running Rotate;
+}
+@keyframes Rotate{
+    100%{transform: rotateY(360deg);}
+}
+
+#scl{
+     border: 5px, solid;
+    height: 250px;
+    width: 450px;
+    font-size: 200px;
+    background-color:gold;
+    text-align: center;
+
+    animation: 5s linear 1s infinite running Scale
+}
+@keyframes Scale{
+    50%{transform: scale(0.5, 0.5);}
+}
+
+#opc{
+    border: 5px, solid;
+    height: 250px;
+    width: 450px;
+    font-size: 200px;
+    background-color:green;
+    text-align: center;
+
+  animation: 5s linear 1s infinite running Opacity
+}
+@keyframes Opacity{
+    50%{opacity: 0%;}
+}
+
+#col{
+      border: 5px, solid;
+    height: 250px;
+    width: 450px;
+    font-size: 200px;
+    background-color:purple;
+    text-align: center;
+
+  animation: 5s linear 1s infinite running Color
+}
+@keyframes Color{
+    0%{background-color: orchid;}
+    20%{background-color: mediumvioletred;}
+    40%{background-color: orange;}
+    60%{background-color: orangered;}
+    80%{background-color: red;}
+    100%{background-color: brown;}
+}

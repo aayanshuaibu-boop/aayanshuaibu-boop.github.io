@@ -1,0 +1,59 @@
+a{
+    font-size: 40px;
+}
+a:link{
+    color: goldenrod;
+}
+a:visited{
+    color: darkcyan;
+}
+a:hover{
+    color: purple;
+}
+a:active{
+    color: gold;
+}
+a:focus{
+    background-color: gray;
+}
+button:hover{
+    background-color:cornflowerblue;
+}
+button:active{
+    background-color:lawngreen;
+}
+button:focus{
+    background-color:deeppink;
+}/*
+li:first-child{
+    background-color: aquamarine;
+}
+li:last-child{
+    background-color: brown;
+}*/
+li:nth-child(3n-2){
+    background-color: gold;
+}/*
+#click::before{
+    content: "✨";
+}*/
+#click::after{
+    content: "💖";
+}
+button::first-letter{
+    font-size: 2cm;
+    font-weight: bold;
+}
+#pop::first-line{
+    font-size: 2cm;
+    font-weight: bold;
+}
+#tt::selection{
+    background-color:magenta;
+}
+#text{
+    text-shadow: 5px 5px 3px red, 5px -5px 3px orange;
+}
+h1{
+    box-shadow:5px 5px 3px rebeccapurple ;
+}

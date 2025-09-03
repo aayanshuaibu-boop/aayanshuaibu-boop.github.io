@@ -1,0 +1,78 @@
+#box{
+     border: 5px, solid;
+    height: 250px;
+    width: 250px;
+    font-size: 22px;
+    background-color:darkseagreen;
+    text-align: center;
+
+    /*transform: translateX(50px);
+    transform: translateY(50px);*/
+    transform: translate(50px,50px);
+    transform: rotateX(108deg);
+    transform: rotateY(108deg);
+    transform: rotateZ(108deg);
+    transform: scaleX(2);
+    transform: scaleY(2);
+    transform: scale(2,2);
+    transform: skewX(45deg);
+    transform: skewY(45deg);
+    transform: skew(25deg,25deg);
+    transform: matrix(2,45deg,45deg,2,50px,50px);
+    /*
+    scaleX()
+    skewY()
+    skewX()
+    scaleY()
+    translateX()
+    translateY()
+    */
+ }
+ #ani{
+     border: 5px, solid;
+    height: 250px;
+    width: 250px;
+    font-size: 225px;
+    background-color:royalblue;
+    text-align: center;
+
+    /*animation: myslides;
+    animation-play-state: running;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-duration: 5s; */
+    
+
+    animation:5s linear 1s infinite running myColor;
+ }
+
+/*#ani:active{
+    animation: myslide 5s linear 1s infinite running;
+}*/
+
+
+ @keyframes myslides{
+   from{margin-left:100%}
+   to{margin-left: 0%;}
+}
+
+@keyframes myRotate{
+    100%{transform:rotateZ(360deg);}
+}
+
+ @keyframes myScale{
+    50%{transform: scale(0.5, 0.5)}
+ }
+ @keyframes myOpacity{
+    50%{opacity: 0%;}
+ }
+
+ @keyframes myColor{
+    0%{background-color:navy;}
+    20%{background-color: darkslateblue;}
+    40%{background-color: cornflowerblue;}
+    60%{background-color: skyblue;}
+    80%{background-color: cyan;}
+    100%{background-color: indigo;}
+ }

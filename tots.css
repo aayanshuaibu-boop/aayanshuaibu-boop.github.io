@@ -1,0 +1,29 @@
+#body{
+    background: linear-gradient(darkgrey,beige);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+p{
+    font-size: 22px;
+    font-weight:lighter;
+    font-family:Georgia,;
+}
+#ani{
+      border: 5px, solid;
+    height: 230px;
+    width: 760px;
+    font-size: 100px;
+    background-color:gold;
+    text-align: center;
+
+     animation: 5s linear 1s infinite running Color
+}
+@keyframes Color{
+    0%{background-color:royalblue;}
+    20%{background-color:palevioletred;}
+    40%{background-color:greenyellow;}
+    60%{background-color:tomato;}
+    80%{background-color:rebeccapurple;}
+    100%{background-color:rosybrown;}
+
+}
